@@ -71,6 +71,30 @@ npm run check     # lint + test + build
 
 После `npm run build` команда `npm start` раздаёт клиент и API одним Express-процессом на `PORT` (по умолчанию 3001).
 
+## Публикация (постоянная ссылка)
+
+Проект готов к деплою на хостинг: сервер слушает `0.0.0.0:$PORT`, секреты не требуются, health-check — `GET /api/health`.
+
+### Render (рекомендуется, есть бесплатный тариф)
+
+1. Откройте [one-click деплой](https://render.com/deploy?repo=https://github.com/isakahram/legkie-na-podjem) и войдите через GitHub.
+2. Выберите репозиторий `isakahram/legkie-na-podjem` и ветку с актуальным кодом.
+3. Render сам подхватит `render.yaml` из корня: сборка `npm install && npm run build`, запуск `npm start`.
+4. После деплоя приложение будет доступно по адресу вида `https://legkie-na-podjem.onrender.com`.
+
+Нюансы бесплатного тарифа Render: сервис «засыпает» после 15 минут без обращений (первый запрос после сна занимает до ~50 секунд), а файловая система эфемерная — локальная SQLite-БД пересоздаётся с демоданными при редеплое. Для стабильной работы без сна и с сохранением данных нужен платный тариф и persistent disk (путь БД задаётся переменной `DATABASE_PATH`).
+
+### Любой Docker-хостинг (Railway, Fly.io, VPS)
+
+В корне лежит `Dockerfile` (Node 22, production-сборка, `EXPOSE 3001`):
+
+```bash
+docker build -t legkie-na-podjem .
+docker run -p 3001:3001 legkie-na-podjem
+```
+
+Для Railway/Fly.io достаточно подключить репозиторий — платформа соберёт образ из `Dockerfile` автоматически.
+
 ## Архитектура
 
 ```text
