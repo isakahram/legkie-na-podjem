@@ -2,7 +2,7 @@
 
 Документ фиксирует два сквозных сценария, по которым проверяется работоспособность продукта на демо-стенде. Оба пути покрыты автотестами (см. [`TESTS.md`](TESTS.md)).
 
-**Демо:** <https://legkie-na-podjem.ru> (зеркало: <https://legkie-na-podjem.up.railway.app>)
+**Демо:** <https://legkie-na-podjem.up.railway.app>
 **Проверка доступности:** `GET /api/health` → `{"ok":true,"service":"legkie-na-podjem-api"}`
 
 ---
@@ -57,18 +57,18 @@
 
 ```bash
 # 1. Доступность сервиса
-curl -s https://legkie-na-podjem.ru/api/health
+curl -s https://legkie-na-podjem.up.railway.app/api/health
 
 # 2. Вход специалиста (cookie сохраняется в cookiejar)
-curl -s -c /tmp/c.txt -X POST https://legkie-na-podjem.ru/api/v1/auth/login \
+curl -s -c /tmp/c.txt -X POST https://legkie-na-podjem.up.railway.app/api/v1/auth/login \
   -H 'Content-Type: application/json' \
   -d '{"email":"maria@legkie.local","password":"SpecialistPass123!"}'
 
 # 3. Список пациентов доступных этому специалисту
-curl -s -b /tmp/c.txt https://legkie-na-podjem.ru/api/v1/patients
+curl -s -b /tmp/c.txt https://legkie-na-podjem.up.railway.app/api/v1/patients
 
 # 4. Недельная сводка дашборда
-curl -s -b /tmp/c.txt https://legkie-na-podjem.ru/api/v1/dashboard
+curl -s -b /tmp/c.txt https://legkie-na-podjem.up.railway.app/api/v1/dashboard
 ```
 
 Полный перечень методов, тел запросов и кодов ответа — в [`API.md`](API.md).

@@ -6,7 +6,7 @@
 | --- | --- |
 | Наставник | Дёмин Антон Юрьевич |
 | Репозиторий CodeLab | https://codelab.tpu.ru/ikk6/legkie-na-podjem |
-| Демо | https://legkie-na-podjem.ru (зеркало: https://legkie-na-podjem.up.railway.app) |
+| Демо | https://legkie-na-podjem.up.railway.app |
 
 ## Команда
 
@@ -46,9 +46,8 @@
 
 | Что | Адрес |
 | --- | --- |
-| Основной домен | <https://legkie-na-podjem.ru> |
-| Зеркало (Railway) | <https://legkie-na-podjem.up.railway.app> |
-| Проверка доступности | <https://legkie-na-podjem.ru/api/health> → `{"ok":true}` |
+| Демо | <https://legkie-na-podjem.up.railway.app> |
+| Проверка доступности | <https://legkie-na-podjem.up.railway.app/api/health> → `{"ok":true}` |
 
 Демо работает без установки и без регистрации, данные демонстрационные. Учётные записи:
 
@@ -72,7 +71,7 @@
 
 **Путь ребёнка (3–4 минуты):**
 
-1. Открыть <https://legkie-na-podjem.ru/child> → экран ввода кода.
+1. Открыть <https://legkie-na-podjem.up.railway.app/child> → экран ввода кода.
 2. Ввести код `ВЕТЕР7` → открывается игровой экран с калибровкой.
 3. Пройти калибровку (тишина → спокойный выдох) → появляется облако с монетами.
 4. Выдыхать в микрофон (или удерживать кнопку в демо-режиме) 30–60 секунд → шарик поднимается, монеты собираются.
@@ -80,7 +79,7 @@
 
 **Путь специалиста (2 минуты):**
 
-1. Открыть <https://legkie-na-podjem.ru/login> → ввести `maria@legkie.local` / `SpecialistPass123!`.
+1. Открыть <https://legkie-na-podjem.up.railway.app/login> → ввести `maria@legkie.local` / `SpecialistPass123!`.
 2. Дашборд → видны пациенты, недельная регулярность и отметки «требует внимания».
 3. Открыть карточку пациента → вкладки «Обзор», «Графики», «Занятия», «Отчёты», «Назначения».
 4. Вкладка «Занятия» → отфильтровать по периоду → скачать CSV → файл содержит текущую выборку.
@@ -125,7 +124,7 @@ $ npm test
 Базовый префикс актуального API — `/api/v1`. Аутентификация — httpOnly-cookie `legkie_session` (или `Authorization: Bearer <token>`). Быстрая проверка:
 
 ```bash
-curl -s https://legkie-na-podjem.ru/api/health
+curl -s https://legkie-na-podjem.up.railway.app/api/health
 # {"ok":true,"service":"legkie-na-podjem-api"}
 ```
 
