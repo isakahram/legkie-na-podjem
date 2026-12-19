@@ -4,8 +4,8 @@
 
 | Поле | Значение |
 | --- | --- |
-| Наставник | <!-- ЗАПОЛНИТЬ --> Фамилия Имя Отчество |
-| Репозиторий CodeLab | <!-- ЗАПОЛНИТЬ --> https://codelab.tpu.ru/<команда>/legkie-na-podjem |
+| Наставник | Дёмин Антон Юрьевич |
+| Репозиторий CodeLab | https://codelab.tpu.ru/ikk6/legkie-na-podjem |
 | Демо | https://legkie-na-podjem.ru (зеркало: https://legkie-na-podjem.up.railway.app) |
 
 ## Команда
