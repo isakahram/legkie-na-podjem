@@ -6,15 +6,13 @@
 | --- | --- |
 | Наставник | <!-- ЗАПОЛНИТЬ --> Фамилия Имя Отчество |
 | Репозиторий CodeLab | <!-- ЗАПОЛНИТЬ --> https://codelab.tpu.ru/<команда>/legkie-na-podjem |
-| Демо | https://legkie-na-podjem.ru |
+| Демо | https://legkie-na-podjem.ru (зеркало: https://legkie-na-podjem.up.railway.app) |
 
 ## Команда
 
 | ФИО | Группа | Роль |
 | --- | --- | --- |
-| <!-- ЗАПОЛНИТЬ --> Фамилия Имя Отчество | 8К51 | Фронтенд-разработчик |
-| <!-- ЗАПОЛНИТЬ --> Фамилия Имя Отчество | 8К51 | Бэкенд-разработчик |
-| <!-- ЗАПОЛНИТЬ --> Фамилия Имя Отчество | 8К52 | Тестировщик |
+| Кахраманов Исмаил Кахраманович | 8К44 | Fullstack-разработчик: продукт, фронтенд, бэкенд, тестирование, дизайн |
 
 ---
 
@@ -135,7 +133,7 @@ curl -s https://legkie-na-podjem.ru/api/health
 
 ## Презентация
 
-Файл для защиты: [`docs/presentation/legkie-na-podjem-defense.pptx`](docs/presentation/legkie-na-podjem-defense.pptx) — 9 основных слайдов и 3 слайда приложения, в заметках к слайдам указан тайминг выступления.
+Файл для защиты: [`docs/presentation/legkie-na-podjem-defense.pptx`](docs/presentation/legkie-na-podjem-defense.pptx) — 9 основных слайдов и 3 слайда приложения, в заметках к слайдам указан тайминг выступления. Как подготовиться и что заменить — [`docs/presentation/README.md`](docs/presentation/README.md).
 
 ---
 
