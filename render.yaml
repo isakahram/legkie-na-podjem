@@ -1,0 +1,14 @@
+# Render Blueprint — автоматический деплой из GitHub
+# Документация: https://render.com/docs/blueprint-spec
+# One-click: https://render.com/deploy?repo=https://github.com/isakahram/legkie-na-podjem
+services:
+  - type: web
+    name: legkie-na-podjem
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
