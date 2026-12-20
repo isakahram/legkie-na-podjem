@@ -16,7 +16,8 @@
 | Доклад | **4:10** при регламенте 5:00 |
 | Node.js | 22.22.3 |
 | Стек | React 19, TypeScript, Vite 7, React Router 7, Express 5, Zod, `node:sqlite`, Vitest |
-| Демо | `legkie-na-podjem.up.railway.app` |
+| Демо | `legkie-na-podjem.ru` |
+| Резерв | `legkie-na-podjem.up.railway.app` |
 | Репозиторий | `codelab.tpu.ru/ikk6/legkie-na-podjem` |
 
 ## Как отвечать на «сколько это стоит»
